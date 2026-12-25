@@ -2,7 +2,7 @@
   "name": "obricks-market-tools",
   "private": true,
   "type": "module",
-  "description": "O Bricks 擴充商店的檢查、打包工具（由 obricks-platform-kit 產生，不要手改）",
+  "description": "O Bricks 擴充商店的檢查、打包工具（由 obricks-kits 產生，不要手改）",
   "dependencies": {
     "@blockly/field-angle": "13.4.0",
     "@blockly/field-bitmap": "13.4.0",
