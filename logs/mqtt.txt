@@ -1,0 +1,5 @@
+2026-11-15T08:51:01.827Z 還沒有上架的版本：repo 要有版本 tag（例如 v1.0.0），而且檢查通過
+2026-11-15T09:00:17.377Z ✓ v1.0.1（5950927）已上架
+2026-12-16T01:15:50.006Z ✗ 讀不到 https://github.com/Antontek/ext-mqtt 的 tag：fatal: repository 'https://github.com/Antontek/ext-mqtt.git/' not found
+2026-12-25T16:27:47.788Z ✓ v1.0.2（7837f1f）已上架
+2026-12-30T16:08:31.351Z ✓ v1.0.3（3c22831）已上架
