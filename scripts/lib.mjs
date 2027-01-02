@@ -51,10 +51,10 @@ export function checkRegistry(data, path = 'registry.json') {
 export const isOfficial = repo => repo.split('/')[0].toLowerCase() === OFFICIAL.toLowerCase()
 
 /**
- * id 的保留字：ob（O Bricks 自己的積木用 ob_ 開頭）不能用；obricks、antontek 開頭的只給官方擴充
+ * id 的保留字：ob（TakuLab 自己的積木用 ob_ 開頭）不能用；obricks、antontek 開頭的只給官方擴充
  */
 export function idProblems(id, repo) {
-  if (id === 'ob' || id.startsWith('ob-')) return [`id 不能是 ob 或 ob- 開頭：積木要用 id 開頭（${id.replace(/-/g, '_')}_…），會和 O Bricks 自己的 ob_ 積木撞名`]
+  if (id === 'ob' || id.startsWith('ob-')) return [`id 不能是 ob 或 ob- 開頭：積木要用 id 開頭（${id.replace(/-/g, '_')}_…），會和 TakuLab 自己的 ob_ 積木撞名`]
   if (!isOfficial(repo) && /^(obricks|antontek)/.test(id)) return [`id 不能用 obricks、antontek 開頭（留給官方擴充）`]
   return []
 }

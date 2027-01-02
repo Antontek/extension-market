@@ -1,8 +1,8 @@
 # 給擴充功能的 repo 用：每次推送都用擴充商店的檢查工具檢查（和登記、上架時的檢查一樣）
 #   - uses: actions/checkout@v5
 #   - uses: Antontek/extension-market@main
-name: 檢查 O Bricks 擴充功能
-description: 用 O Bricks 擴充商店的檢查工具檢查擴充功能
+name: 檢查 TakuLab 擴充功能
+description: 用 TakuLab 擴充商店的檢查工具檢查擴充功能
 inputs:
   path:
     description: 擴充功能的資料夾（extension.json 所在的地方）

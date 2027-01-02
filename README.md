@@ -1,6 +1,6 @@
-# O Bricks 擴充商店
+# TakuLab 擴充商店
 
-O Bricks 編輯器「擴充商店」的登記清單與自動打包。運作方式與 Arduino 的函式庫管理員相同：
+TakuLab 編輯器「擴充商店」的登記清單與自動打包。運作方式與 Arduino 的函式庫管理員相同：
 
 - 每個擴充功能為**作者自己的 GitHub repo**。
 - 第一次於本 repo 的 `registry.json` **登記一次**（提交 PR）。
@@ -51,7 +51,7 @@ ext-ultrasonic/
   "version": "1.0.1",
   "name": { "zh-hant": "超音波感測器", "zh-hans": "超声波传感器", "en": "Ultrasonic sensor", "ja": "超音波センサー" },
   "description": { "zh-hant": "HC-SR04 超音波測距模組，量測前方物體的距離（公分）。", "en": "…" },
-  "author": "O Bricks",
+  "author": "TakuLab",
   "category": "sensor",
   "app": ">=1.2.0",
   "codeTypes": ["micropython"],
@@ -274,7 +274,7 @@ I2C 的例子（OLED 螢幕；`requires` 寫 `{ "ports": ["i2c"] }`，積木有 
 
 `pybricks` 的擴充功能請以 `requires` 撰寫（不列 `boards`），即適用網站上每塊 Pybricks 的板子；檢查時於範例主機 PyHub 上進行。`cpp` 的擴充功能同樣以 `requires` 撰寫，檢查時於標準測試板（C++）上進行。
 
-O Bricks 主機的通用腳位（`gpio`、`i2c` 等）整理中，加入後將更新本表；以通用腳位撰寫的擴充功能屆時會自動出現在 O Bricks 的專案，不需修改。
+O Bricks 主機的通用腳位（`gpio`、`i2c` 等）整理中，加入後將更新本表；以通用腳位撰寫的擴充功能屆時會自動出現在 TakuLab 的專案，不需修改。
 
 ### lib/
 
@@ -282,7 +282,7 @@ O Bricks 主機的通用腳位（`gpio`、`i2c` 等）整理中，加入後將�
 
 ### 範例：samples/
 
-範例於 O Bricks 編輯器中製作、匯出為 `.obk`，放入 `samples/`，並撰寫 `samples.json`：
+範例於 TakuLab 編輯器中製作、匯出為 `.obk`，放入 `samples/`，並撰寫 `samples.json`：
 
 ```json
 [
@@ -333,7 +333,7 @@ node tools/obricks-market-tools.mjs check ../ext-你的擴充 --market https://r
 上架前可先安裝在自己的瀏覽器，連接主機試用積木：
 
 1. 將擴充功能的資料夾壓縮成 zip。最上層為 `extension.json`，或外面多包一層資料夾亦可（例如 GitHub repo 的「Code → Download ZIP」）。
-2. 在 O Bricks 編輯器開啟「擴充商店」，按「**安裝自己的擴充**」，選擇此 zip。
+2. 在 TakuLab 編輯器開啟「擴充商店」，按「**安裝自己的擴充**」，選擇此 zip。
 3. 安裝後顯示於擴充商店最上方的「自己安裝的」，專案同樣由積木分類列的「＋ 擴充」加入。
 
 - 安裝時進行格式檢查（檢查工具的第一部分：名稱前綴、積木清單、文字、產生程式碼的樣板、範例），未通過時列出原因；在每塊板子上建立積木與檢查 Python 語法，請使用上方的指令。
@@ -375,7 +375,7 @@ jobs:
 id 的規則：
 
 - 不得與已登記者重複。
-- 不得以 `ob` 或 `ob-` 開頭：會與 O Bricks 自己的 `ob_` 積木衝突。
+- 不得以 `ob` 或 `ob-` 開頭：會與 TakuLab 自己的 `ob_` 積木衝突。
 - 以 `obricks`、`antontek` 開頭者保留給官方擴充功能。
 
 ## 四、發布新版
